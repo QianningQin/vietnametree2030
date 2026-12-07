@@ -1,0 +1,7 @@
+*.tif
+*.tiff
+*.nc
+*.zip
+__pycache__/
+*.pyc
+*.spyproject/
